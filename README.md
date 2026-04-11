@@ -1,0 +1,2 @@
+# RGUI
+GUI for ripgrep
