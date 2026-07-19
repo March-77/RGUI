@@ -160,32 +160,6 @@ macOS:
 ./.venv/bin/python -m nuitka --standalone --enable-plugin=tk-inter --macos-create-app-bundle --output-dir=build main.py
 ```
 
-## GitHub 上传模板
-
-你可以直接使用当前 README，也可以在仓库首页保留下面这段简版介绍：
-
-````md
-# RGUI
-
-Terminal 风格的 ripgrep 桌面搜索工具。
-
-## Features
-
-- Streaming search results from `rg`
-- Dark terminal-like UI
-- Clickable filenames
-- Cross-platform desktop app with Python 3
-
-## Quick Start
-
-```bash
-pip install -r requirements.txt
-python main.py
-```
-
-> Requires `ripgrep (rg)` in PATH.
-````
-
 ## 后续可扩展方向
 
 - 增加文件类型过滤和忽略规则设置
